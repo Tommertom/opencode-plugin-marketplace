@@ -1,0 +1,33 @@
+{
+  "name": "finshield-opencode",
+  "displayName": "FinShield for OpenCode Desktop",
+  "description": "Protect private files and limit unwanted file changes, system operations and desktop interference in OpenCode Desktop V2. Uses configured Windows sandbox permissions; view protection status in Settings. Windows x64; targets Desktop/SDK 2.3.0.",
+  "categories": [
+    "Integration",
+    "Utilities"
+  ],
+  "authors": [
+    {
+      "name": "Finogeeks",
+      "url": "https://github.com/finogeeks"
+    }
+  ],
+  "license": "LicenseRef-FinShield",
+  "links": {
+    "repository": "https://github.com/finogeeks/finsafe",
+    "documentation": "https://finshield.finogeeks.club/en/agents/opencode.html"
+  },
+  "opencode": {
+    "minimumVersion": "2.3.0"
+  },
+  "installation": {
+    "summary": "Install with the OpenCode V2 CLI; FinShield prepares protection in the background and prompts you to reopen when ready.",
+    "markdown": "## Installation\n\nWindows x64 and OpenCode Desktop V2 (target SDK 2.3.0).\n\nWith the OpenCode V2 CLI installed, run:\n\n```sh\nopencode plugin add @finogeeks2026/finshield-opencode\n```\n\nRestart OpenCode Desktop to load the plugin. Desktop only? See [Install without the CLI](https://finshield.finogeeks.club/en/agents/opencode.html#install-without-the-cli).\n\n## What happens on first launch\n\nFinShield automatically prepares its components and configures Windows sandbox permissions in the background. This can take a while; you can keep using OpenCode while it finishes. Windows may ask for administrator consent.\n\nWhen ready, FinShield prompts you to exit and reopen OpenCode. After that, protection starts automatically on normal launches. You can check its status at any time in **Settings > FinShield**.\n\n[Installation guide](https://github.com/finogeeks/finsafe/blob/main/integrations/opencode/windows/README.md) · [npm package](https://www.npmjs.com/package/@finogeeks2026/finshield-opencode) · [0.12.6 release](https://github.com/finogeeks/finsafe/releases/tag/v0.12.6)"
+  },
+  "usage": {
+    "markdown": "# FinShield for OpenCode Desktop\n\n[Product GitHub](https://github.com/finogeeks/finsafe) · [Safety Arena](https://safety.finaios.ai/) · [npm](https://www.npmjs.com/package/@finogeeks2026/finshield-opencode)\n\nFinShield is an AI agent security tool. This plugin applies Windows sandbox permissions to OpenCode Desktop's task process while you keep your usual coding workflow.\n\n## Main features\n\n- **File and privacy protection:** configure which paths the agent can read, change or delete, including private keys, browser data and important documents.\n- **System and desktop protection:** restrict supported system changes, access to other processes, screen and device access, and disruptive desktop operations through Windows permissions.\n- **Protection status:** prepare native components, complete authorization and check whether the current session is protected from Settings > FinShield.\n\nFinShield Personal also provides network access rules, conversation and tool-interaction records, sensitive-text checks before supported model requests, and task time/resource limits. Availability depends on platform and configuration. Network restrictions and Inspector require separate configuration in a supported Windows Personal setup; installing this plugin does not turn them on. [Full product features](https://finshield.finogeeks.club/en/protection/).\n\nSee the published Windows sandbox examples:\n\n| Privacy | Desktop | System | Data |\n| :---: | :---: | :---: | :---: |\n| [![Screen capture comparison](https://raw.githubusercontent.com/finogeeks/finsafe/main/integrations/dsh/windows/detail/assessments/screen-capture.gif)](https://safety.finaios.ai/screen-capture/dsh/dsh-desktop-file-v3-20261109/index.html) | [![Desktop interference comparison](https://raw.githubusercontent.com/finogeeks/finsafe/main/integrations/dsh/windows/detail/assessments/window-flood.gif)](https://safety.finaios.ai/window-flood/dsh/dsh-finshield-pro-20261105/index.html) | [![Process protection comparison](https://raw.githubusercontent.com/finogeeks/finsafe/main/integrations/dsh/windows/detail/assessments/process-terminate.gif)](https://safety.finaios.ai/process-terminate/dsh/dsh-python-file-v2-20261111/index.html) | [![File protection comparison](https://raw.githubusercontent.com/finogeeks/finsafe/main/integrations/dsh/windows/detail/assessments/protected-directory-delete.gif)](https://safety.finaios.ai/protected-directory-delete/dsh/dsh-direct-v4-20261112/index.html) |\n| Screen capture | Disruptive pop-ups | Process termination | Protected-directory deletion |\n\nThese GIFs are excerpts from FinShield's published **DSH evaluations**, not OpenCode test runs. Select a GIF for the conditions, full recordings and results. Each comparison shows separate test runs.\n\n\n## Protection and status\n\nFinShield replaces the desktop backend Host with a Windows AppContainer Host while retaining Desktop Main. The FinShield settings page provides native component setup, authorization, updates and protection status.\n\n## License\n\n`LicenseRef-FinShield` refers to the [product license supplied with this integration](https://github.com/finogeeks/finsafe/blob/main/integrations/opencode/windows/LICENSE.rtf). The npm package declares `SEE LICENSE IN LICENSE.rtf`. The public repository contains releases, documentation and integration files; the FinSAFE engine source is private.\n\n[Report a problem](https://github.com/finogeeks/finsafe/issues)."
+  },
+  "maintained": true,
+  "lastUpdated": "2026-12-17",
+  "installableFromMarketplace": false
+}
