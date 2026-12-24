@@ -1,0 +1,32 @@
+{
+  "name": "feweroc",
+  "displayName": "FewerOC",
+  "description": "Zero-configuration token-economy plugin for OpenCode V2 that deterministically trims redundant old tool results, logs, and bulky JSON before each model request, keeping digest-verified recovery handles so omitted content can be restored with feweroc_expand. Free proprietary freeware (not open source); validated on OpenCode v2.5.1.",
+  "categories": [
+    "Productivity",
+    "Utilities"
+  ],
+  "authors": [
+    {
+      "name": "Daniel Strandt",
+      "url": "https://github.com/DanielStrandt"
+    }
+  ],
+  "license": "LicenseRef-FewerOC-Proprietary",
+  "links": {
+    "repository": "https://github.com/RUBRIC2013/FewerOC",
+    "homepage": "https://github.com/RUBRIC2013/FewerOC#readme"
+  },
+  "opencode": {
+    "minimumVersion": "2.5.0"
+  },
+  "installation": {
+    "summary": "Install with `opencode plugin add feweroc` (npm), or copy feweroc.js v1.5.7 into .opencode/plugins/ and run /reload in OpenCode v2.5 or newer.",
+    "markdown": "## Installation\n\n**npm:** run `opencode plugin add feweroc`, then `/reload` if OpenCode is already open.\n\n**Single file:** download `feweroc.js` v1.5.7 from the [release](https://github.com/RUBRIC2013/FewerOC/releases/download/v1.5.7/feweroc.js), copy it to `.opencode/plugins/feweroc.js` in your project (or `~/.config/opencode/plugins/feweroc.js` for all projects), and run `/reload` in OpenCode.\n\nNo config file or account is needed. If upgrading from a pre-1.5 build, remove any old `feweroc.ts` file first."
+  },
+  "usage": {
+    "markdown": "## Usage\n\nFewerOC works automatically once loaded: on every model request a deterministic local router proposes smaller views of old, completed tool results and a single admission gate admits the candidate only if the whole request is estimated smaller. OpenCode history is never modified.\n\n### Commands\n- `/feweroc-status` - show local estimates since the last reset (requests seen, optimized requests, estimated tokens saved, top contributors, rejection reasons).\n- `/feweroc-reset` - reset the local counters to zero.\n\nThe `feweroc_expand` tool restores digest-verified original lines for handle-bearing omissions while the artifact is authorized and unexpired."
+  },
+  "maintained": true,
+  "lastUpdated": "2026-12-24"
+}
